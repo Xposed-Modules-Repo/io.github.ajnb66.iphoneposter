@@ -29,6 +29,12 @@
 
 LSPosed 仓库版使用独立包名 `io.github.ajnb66.iphoneposter`。早期手动测试包 `com.doubao.iphoneposter` **不能直接覆盖升级**，两者可以短暂共存，但请只启用一个模块；建议设置好新版后卸载旧测试包。
 
+## 开源
+
+源码以 **GPL-3.0** 开源：<https://github.com/AJNB66/iPhoneCallPoster>
+
+仓库包含完整 Java 源码、资源文件、编译脚本与更新记录，不包含官方签名 keystore。自行编译、修改请遵守 GPL-3.0 并保留原作者署名；官方安装包只从本仓库 Release 下载。
+
 ## 反馈
 
 - 官方 QQ 群：751464746
